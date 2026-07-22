@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        padding: 16px;
+        width: 300px;
+        margin: 0;
+      }
+      h1 {
+        font-size: 1.1em;
+        margin: 0 0 14px;
+      }
+      .field {
+        margin-bottom: 12px;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+        font-size: 0.9em;
+      }
+      .hint {
+        font-weight: 400;
+        color: #666;
+        font-size: 0.82em;
+      }
+      input[type="text"] {
+        width: 100%;
+        padding: 7px;
+        box-sizing: border-box;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      button {
+        width: 100%;
+        padding: 9px;
+        cursor: pointer;
+        border: 0;
+        border-radius: 4px;
+        background: #7c3aed;
+        color: #fff;
+        font-weight: 600;
+      }
+      #status {
+        margin-top: 10px;
+        color: #16a34a;
+        font-size: 0.9em;
+        min-height: 1.1em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Obsidian Bookmarker</h1>
+    <div class="field">
+      <label for="vault"
+        >Vault Name <span class="hint">(exact, as in Obsidian)</span></label
+      >
+      <input type="text" id="vault" placeholder="notes" />
+    </div>
+    <div class="field">
+      <label for="folder"
+        >Target Folder <span class="hint">(inside vault, optional)</span></label
+      >
+      <input type="text" id="folder" placeholder="Bookmarks" />
+    </div>
+    <button id="save">Save Settings</button>
+    <div id="status"></div>
+    <script src="options.js"></script>
+  </body>
+</html>
