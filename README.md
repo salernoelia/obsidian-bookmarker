@@ -1,6 +1,6 @@
 # Obsidian Bookmarker
 
-Minimal Firefox extension. Click toolbar icon → creates a Markdown note in your Obsidian vault for the current page. Uses the native `obsidian://new` URI — **no Obsidian plugin, no local server.**
+Minimal Firefox extension. Click toolbar icon → creates a Markdown note in your Obsidian vault for the current page. Uses the native `obsidian://new` URI without any Obsidian Plugin required.
 
 ## Note format
 
