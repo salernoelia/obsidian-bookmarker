@@ -1,7 +1,6 @@
-// Firefox MV3 background script. Creates an Obsidian note via the native
-// obsidian://new URI. No third-party Obsidian plugin required.
+// obsidian://new URI. no third-party Obsidian plugin required for utilizing extension
 
-// Strip characters illegal in filenames / Obsidian note names.
+// sanitize / strip characters illegal in filenames / Obsidian note names.
 function sanitizeFilename(title) {
   return (title || "Untitled")
     .replace(/[/\\?%*:|"<>#^[\]]/g, "-")
@@ -33,11 +32,10 @@ browser.action.onClicked.addListener(async (tab) => {
     vault: "notes",
     folder: "Bookmarks",
   });
-  // Tracks whether the user has already granted Firefox's one-time
-  // "open Obsidian?" external-protocol prompt.
+
+
   const { primed = false } = await browser.storage.local.get("primed");
 
-  // No vault configured yet — send user to settings instead of failing silently.
   if (!settings.vault) {
     await browser.runtime.openOptionsPage();
     return;

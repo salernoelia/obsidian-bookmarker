@@ -14,7 +14,7 @@ document.getElementById("save").addEventListener("click", async () => {
   await browser.storage.sync.set({ vault, folder });
 
   const status = document.getElementById("status");
-  status.textContent = vault ? "Settings saved!" : "Saved — but Vault Name is empty.";
+  status.textContent = vault ? "Settings saved!" : "Saved, but Vault Name is empty.";
   status.style.color = vault ? "#16a34a" : "#d97706";
   setTimeout(() => {
     status.textContent = "";
